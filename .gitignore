@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+*.pyc
+faiss_index/
+uploads/
+*.egg-info/
+.DS_Store
+test_parser.py
+test_chunker.py
+test_embedder.py
+test_vector_store.py
+test_llm.py
